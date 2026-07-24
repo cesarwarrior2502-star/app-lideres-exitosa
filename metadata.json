@@ -1,0 +1,6 @@
+{
+  "name": "Aplicación de Digitación de Líderes",
+  "description": "Sistema completo para administración, digitación y seguimiento de líderes, reuniones, asistentes y barrios con reportes en Excel/PDF y auditoría.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
